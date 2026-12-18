@@ -1,0 +1,123 @@
+lugares OSM: 2603
+35001 Agaete 1/1: 9 zonas · 11.7 MB
+35002 Agüimes 1/1: 16 zonas · 18.2 MB
+35003 Antigua 1/3: 20 zonas · 15.0 MB
+35003 Antigua 2/3: 20 zonas · 13.9 MB
+35003 Antigua 3/3: 3 zonas · 2.6 MB
+35004 Arrecife 1/1: 7 zonas · 7.1 MB
+35005 Artenara 1/1: 10 zonas · 15.5 MB
+35006 Arucas 1/1: 12 zonas · 14.4 MB
+35007 Betancuria 1/1: 8 zonas · 8.2 MB
+35008 Firgas 1/1: 3 zonas · 4.8 MB
+35009 Gáldar 1/2: 20 zonas · 23.5 MB
+35009 Gáldar 2/2: 1 zonas · 0.8 MB
+35010 Haría 1/1: 18 zonas · 15.5 MB
+35011 Ingenio 1/1: 11 zonas · 14.2 MB
+35012 Mogán 1/2: 20 zonas · 25.4 MB
+35012 Mogán 2/2: 7 zonas · 9.0 MB
+35013 Moya 1/1: 10 zonas · 15.5 MB
+35014 Oliva, La 1/3: 20 zonas · 16.1 MB
+35014 Oliva, La 2/3: 20 zonas · 16.3 MB
+35014 Oliva, La 3/3: 15 zonas · 10.0 MB
+35015 Pájara 1/3: 20 zonas · 16.8 MB
+35015 Pájara 2/3: 20 zonas · 16.8 MB
+35015 Pájara 3/3: 14 zonas · 10.1 MB
+35016 Palmas de Gran Canaria, Las 1/2: 20 zonas · 29.6 MB
+35016 Palmas de Gran Canaria, Las 2/2: 9 zonas · 11.4 MB
+35017 Puerto del Rosario 1/3: 20 zonas · 16.2 MB
+35017 Puerto del Rosario 2/3: 20 zonas · 15.6 MB
+35017 Puerto del Rosario 3/3: 18 zonas · 13.6 MB
+35018 San Bartolomé 1/1: 10 zonas · 8.9 MB
+35019 San Bartolomé de Tirajana 1/4: 20 zonas · 24.4 MB
+35019 San Bartolomé de Tirajana 2/4: 20 zonas · 23.1 MB
+35019 San Bartolomé de Tirajana 3/4: 20 zonas · 28.7 MB
+35019 San Bartolomé de Tirajana 4/4: 2 zonas · 2.5 MB
+35020 Aldea de San Nicolás, La 1/2: 20 zonas · 24.1 MB
+35020 Aldea de San Nicolás, La 2/2: 6 zonas · 7.2 MB
+35021 Santa Brígida 1/1: 8 zonas · 12.7 MB
+35022 Santa Lucía de Tirajana 1/1: 20 zonas · 23.5 MB
+35023 Santa María de Guía de Gran Canaria 1/1: 9 zonas · 11.1 MB
+35024 Teguise 1/3: 20 zonas · 17.2 MB
+35024 Teguise 2/3: 20 zonas · 14.2 MB
+35024 Teguise 3/3: 19 zonas · 13.3 MB
+35025 Tejeda 1/1: 16 zonas · 24.2 MB
+35026 Telde 1/2: 20 zonas · 24.4 MB
+35026 Telde 2/2: 10 zonas · 11.1 MB
+35027 Teror 1/1: 6 zonas · 9.8 MB
+35028 Tías 1/1: 19 zonas · 16.2 MB
+35029 Tinajo 1/1: 17 zonas · 14.5 MB
+35030 Tuineje 1/3: 20 zonas · 17.5 MB
+35030 Tuineje 2/3: 20 zonas · 16.7 MB
+35030 Tuineje 3/3: 19 zonas · 16.0 MB
+35031 Valsequillo de Gran Canaria 1/1: 7 zonas · 10.9 MB
+35032 Valleseco 1/1: 4 zonas · 6.7 MB
+35033 Vega de San Mateo 1/1: 11 zonas · 17.4 MB
+35034 Yaiza 1/2: 20 zonas · 15.8 MB
+35034 Yaiza 2/2: 20 zonas · 15.8 MB
+38001 Adeje 1/2: 20 zonas · 21.8 MB
+38001 Adeje 2/2: 1 zonas · 1.6 MB
+38002 Agulo 1/1: 5 zonas · 6.2 MB
+38003 Alajeró 1/1: 9 zonas · 11.3 MB
+38004 Arafo 1/1: 4 zonas · 6.5 MB
+38005 Arico 1/2: 20 zonas · 22.1 MB
+38005 Arico 2/2: 15 zonas · 19.6 MB
+38006 Arona 1/2: 20 zonas · 21.1 MB
+38006 Arona 2/2: 2 zonas · 1.7 MB
+38007 Barlovento 1/1: 8 zonas · 9.3 MB
+38008 Breña Alta 1/1: 4 zonas · 6.1 MB
+38009 Breña Baja 1/1: 5 zonas · 5.6 MB
+38010 Buenavista del Norte 1/1: 12 zonas · 14.2 MB
+38011 Candelaria 1/1: 12 zonas · 14.6 MB
+38012 Fasnia 1/1: 7 zonas · 8.0 MB
+38013 Frontera 1/1: 19 zonas · 20.3 MB
+38014 Fuencaliente de la Palma 1/1: 10 zonas · 11.3 MB
+38015 Garachico 1/1: 6 zonas · 7.8 MB
+38016 Garafía 1/2: 20 zonas · 27.3 MB
+38016 Garafía 2/2: 3 zonas · 3.8 MB
+38017 Granadilla de Abona 1/2: 20 zonas · 21.8 MB
+38017 Granadilla de Abona 2/2: 10 zonas · 12.2 MB
+38018 Guancha, La 1/1: 4 zonas · 5.2 MB
+38019 Guía de Isora 1/2: 20 zonas · 23.5 MB
+38019 Guía de Isora 2/2: 1 zonas · 1.7 MB
+38020 Güímar 1/2: 20 zonas · 24.1 MB
+38020 Güímar 2/2: 5 zonas · 6.8 MB
+38021 Hermigua 1/1: 9 zonas · 13.5 MB
+38022 Icod de los Vinos 1/1: 15 zonas · 23.7 MB
+38023 San Cristóbal de La Laguna 1/2: 20 zonas · 28.9 MB
+38023 San Cristóbal de La Laguna 2/2: 12 zonas · 14.7 MB
+38024 Llanos de Aridane, Los 1/1: 9 zonas · 10.2 MB
+38025 Matanza de Acentejo, La 1/1: 5 zonas · 7.7 MB
+38026 Orotava, La 1/1: 14 zonas · 20.5 MB
+38027 Paso, El 1/1: 19 zonas · 30.0 MB
+38028 Puerto de la Cruz 1/1: 4 zonas · 4.5 MB
+38029 Puntagorda 1/1: 4 zonas · 5.7 MB
+38030 Puntallana 1/1: 9 zonas · 9.5 MB
+38031 Realejos, Los 1/1: 12 zonas · 16.3 MB
+38032 Rosario, El 1/1: 10 zonas · 14.8 MB
+38033 San Andrés y Sauces 1/1: 5 zonas · 4.7 MB
+38034 San Juan de la Rambla 1/1: 3 zonas · 2.4 MB
+38035 San Miguel de Abona 1/1: 12 zonas · 14.5 MB
+38036 San Sebastián de la Gomera 1/1: 19 zonas · 23.6 MB
+38037 Santa Cruz de la Palma 1/1: 5 zonas · 7.1 MB
+38038 Santa Cruz de Tenerife 1/3: 20 zonas · 26.8 MB
+38038 Santa Cruz de Tenerife 2/3: 20 zonas · 24.5 MB
+38038 Santa Cruz de Tenerife 3/3: 1 zonas · 0.5 MB
+38039 Santa Úrsula 1/1: 5 zonas · 6.7 MB
+38040 Santiago del Teide 1/1: 11 zonas · 12.7 MB
+38041 Sauzal, El 1/1: 4 zonas · 5.7 MB
+38042 Silos, Los 1/1: 5 zonas · 5.2 MB
+38043 Tacoronte 1/1: 8 zonas · 11.1 MB
+38044 Tanque, El 1/1: 4 zonas · 6.0 MB
+38045 Tazacorte 1/1: 7 zonas · 5.9 MB
+38046 Tegueste 1/1: 6 zonas · 8.5 MB
+38047 Tijarafe 1/1: 13 zonas · 18.3 MB
+38048 Valverde 1/2: 20 zonas · 20.9 MB
+38048 Valverde 2/2: 7 zonas · 7.0 MB
+38049 Valle Gran Rey 1/1: 9 zonas · 10.1 MB
+38050 Vallehermoso 1/2: 20 zonas · 25.7 MB
+38050 Vallehermoso 2/2: 5 zonas · 5.5 MB
+38051 Victoria de Acentejo, La 1/1: 2 zonas · 2.5 MB
+38052 Vilaflor de Chasna 1/1: 12 zonas · 17.6 MB
+38053 Villa de Mazo 1/1: 16 zonas · 18.5 MB
+38901 Pinar de El Hierro, El 1/1: 17 zonas · 18.5 MB
+índice: 121 ficheros · 1.66 GB
